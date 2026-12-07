@@ -7,7 +7,7 @@
 
 int main()
 {
-    std::cout << Year2015::DayFour::FirstStar();
+    std::cout << Year2026::DayFive::FirstStar();
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu

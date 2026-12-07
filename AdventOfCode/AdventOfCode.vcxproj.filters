@@ -45,6 +45,15 @@
     <ClCompile Include="Day2_2026.cpp">
       <Filter>Source Files\2026</Filter>
     </ClCompile>
+    <ClCompile Include="Day3_2026.cpp">
+      <Filter>Source Files\2026</Filter>
+    </ClCompile>
+    <ClCompile Include="Day4_2026.cpp">
+      <Filter>Source Files\2026</Filter>
+    </ClCompile>
+    <ClCompile Include="Day5_2026.cpp">
+      <Filter>Source Files\2026</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Year2026.h">
@@ -74,6 +83,15 @@
       <Filter>Source Files\2015</Filter>
     </Text>
     <Text Include="InputDay2_2026.txt">
+      <Filter>Source Files\2026</Filter>
+    </Text>
+    <Text Include="InputDay3_2026.txt">
+      <Filter>Source Files\2026</Filter>
+    </Text>
+    <Text Include="InputDay4_2026.txt">
+      <Filter>Source Files\2026</Filter>
+    </Text>
+    <Text Include="InputDay5_2026.txt">
       <Filter>Source Files\2026</Filter>
     </Text>
   </ItemGroup>
