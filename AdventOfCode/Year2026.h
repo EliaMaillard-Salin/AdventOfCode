@@ -1,5 +1,7 @@
 #pragma once
 
+#include <string>
+
 namespace Year2026
 {
 
@@ -41,8 +43,13 @@ namespace Year2026
 
 	namespace DaySeven
 	{
-		int FirstStar();
+		std::string FirstStar();
 		int SecondStar();
+	};
+	namespace DayEight
+	{
+		std::string FirstStar();
+		std::string SecondStar();
 	};
 
 

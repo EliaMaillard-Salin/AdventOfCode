@@ -133,6 +133,9 @@
     <ClCompile Include="Day2_2015.cpp" />
     <ClCompile Include="Day4_2026.cpp" />
     <ClCompile Include="Day5_2026.cpp" />
+    <ClCompile Include="Day6_2026.cpp" />
+    <ClCompile Include="Day7_2026.cpp" />
+    <ClCompile Include="Day8_2026.cpp" />
     <ClCompile Include="Utils.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -150,6 +153,9 @@
     <Text Include="InputDay3_2026.txt" />
     <Text Include="InputDay4_2026.txt" />
     <Text Include="InputDay5_2026.txt" />
+    <Text Include="InputDay6_2026.txt" />
+    <Text Include="InputDay7_2026.txt" />
+    <Text Include="InputDay8_2026.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

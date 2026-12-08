@@ -72,21 +72,30 @@ int Year2026::DayThree::SecondStar()
             if (currentTab[row][col] == '.')
                 continue;
             // col == #
-            for (int rowToComp = row; rowToComp < currentTab.size(); rowToComp++)
+            // Check Straight square
+            for (int compIndex = 1; col + compIndex < currentTab[row].size(); compIndex++)
             {
-                for (int colToComp = 0; colToComp < currentTab[rowToComp].size(); colToComp++)
-                {
-                    if (rowToComp == row && colToComp == 0)
-                    {
-                        colToComp = col + 1;
-                        if (colToComp >= currentTab[rowToComp].size())
-                            continue;
-                    }
+                if (currentTab[row][col + compIndex] == '.')
+                    continue;
+                distanceBetweenSquare = compIndex;
+                if ((row + distanceBetweenSquare) >= currentTab.size() || col + distanceBetweenSquare >= currentTab[row].size())
+                    continue;
+                bool isSquare = currentTab[row + distanceBetweenSquare][col] == '#' && currentTab[row + distanceBetweenSquare][col + distanceBetweenSquare] == '#';
+                if (isSquare)
+                    squareCount++;
+            }
 
+            for (int rowToComp = row + 1; rowToComp < currentTab.size(); rowToComp++)
+            {
+                for (int colToComp = 0; colToComp < col; colToComp++)
+                {
                     if (currentTab[rowToComp][colToComp] == '.')
                         continue;
                     int rowDist = std::abs(row - rowToComp);
                     int colDist = std::abs(col - colToComp);
+
+                    if (rowDist == 0 || colDist == 0)
+                        continue;
 
                     if ((rowToComp + colDist) >= currentTab.size() || (colToComp + rowDist >= currentTab[row].size())
                         || (row + colDist) >= currentTab.size() || (col + rowDist >= currentTab[row].size()))

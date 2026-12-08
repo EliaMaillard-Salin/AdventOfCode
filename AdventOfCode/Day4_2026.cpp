@@ -21,7 +21,19 @@ int Year2026::DayFour::FirstStar()
 
     for (int i = 0; i < currentTab.size(); i++)
     {
-        
+        int colorCount = 0;
+        for (char c : currentTab[i])
+        {
+            if (c != '?')
+                colorCount++;
+        }
+        if (colorCount <= 1)
+        {
+            instructionCount++;
+            continue;
+        }
+
+
     }
 
 
