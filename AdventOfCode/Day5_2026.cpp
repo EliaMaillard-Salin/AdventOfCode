@@ -196,7 +196,9 @@ int Year2026::DayFive::SecondStar()
 
     for (int i = 0; i < currentTab.size();i++)
     {
-        
+        int cSum = 0;
+        cSum = ApplyTile(currentTab[i], cSum);
+
     }
 
 

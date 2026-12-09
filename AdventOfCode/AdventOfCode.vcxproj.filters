@@ -63,6 +63,9 @@
     <ClCompile Include="Day8_2026.cpp">
       <Filter>Source Files\2026</Filter>
     </ClCompile>
+    <ClCompile Include="Day9_2026.cpp">
+      <Filter>Source Files\2026</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Year2026.h">
@@ -112,5 +115,6 @@
     <Text Include="InputDay8_2026.txt">
       <Filter>Source Files\2026</Filter>
     </Text>
+    <Text Include="InputDay9_2026.txt" />
   </ItemGroup>
 </Project>

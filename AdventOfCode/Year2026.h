@@ -52,6 +52,11 @@ namespace Year2026
 		std::string SecondStar();
 	};
 
+	namespace DayNine
+	{
+		long long FirstStar();
+		long long SecondStar();
+	};
 
 }
 
