@@ -124,6 +124,8 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="AdventOfCode.cpp" />
+    <ClCompile Include="AStarAlgo.cpp" />
+    <ClCompile Include="Day10_2026.cpp" />
     <ClCompile Include="Day1_2015.cpp" />
     <ClCompile Include="Day2_2026.cpp" />
     <ClCompile Include="Day3_2026.cpp" />
@@ -140,12 +142,14 @@
     <ClCompile Include="Utils.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="AStarAlgo.h" />
     <ClInclude Include="Utils.h" />
     <ClInclude Include="Year2015.h" />
     <ClInclude Include="Year2026.h" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="InputD4_2015.txt" />
+    <Text Include="InputDay10_2026.txt" />
     <Text Include="InputDay1_2026.txt" />
     <Text Include="InputD1_2015.txt" />
     <Text Include="InputD3_2015.txt" />

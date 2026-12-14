@@ -58,5 +58,25 @@ namespace Year2026
 		long long SecondStar();
 	};
 
+	namespace DayTen
+	{
+		int FirstStar();
+		int SecondStar();
+	};
+
+	namespace DayEleven
+	{
+		int FirstStar();
+		int SecondStar();
+	};
+
+	namespace DayTwelve
+	{
+		int FirstStar();
+		int SecondStar();
+	};
+
+
+
 }
 

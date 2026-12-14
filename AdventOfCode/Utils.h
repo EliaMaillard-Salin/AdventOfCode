@@ -3,6 +3,8 @@
 #include <vector>
 #include <string>
 
+
+
 namespace Utils
 {
 	int FindSmallest(std::vector<int>const& list);
@@ -10,4 +12,4 @@ namespace Utils
 	int FindBiggestID(std::vector<int>const& list);
 
 	std::string MD5Algorithm(std::string input);
-}
+};

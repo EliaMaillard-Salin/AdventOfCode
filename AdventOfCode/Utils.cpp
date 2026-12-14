@@ -3,7 +3,9 @@
 #include <iostream>
 #include <bitset>
 #include <queue>
-
+#include <limits>
+#include <list>
+#define inf std::numeric_limits<int>::max()
 
 int Utils::FindSmallest(std::vector<int>const & list)
 {
@@ -79,3 +81,4 @@ std::string Utils::MD5Algorithm(std::string input)
 
 	return output;
 }
+

@@ -66,6 +66,12 @@
     <ClCompile Include="Day9_2026.cpp">
       <Filter>Source Files\2026</Filter>
     </ClCompile>
+    <ClCompile Include="AStarAlgo.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Day10_2026.cpp">
+      <Filter>Source Files\2026</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Year2026.h">
@@ -75,6 +81,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Utils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AStarAlgo.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
@@ -115,6 +124,11 @@
     <Text Include="InputDay8_2026.txt">
       <Filter>Source Files\2026</Filter>
     </Text>
-    <Text Include="InputDay9_2026.txt" />
+    <Text Include="InputDay10_2026.txt">
+      <Filter>Source Files\2026</Filter>
+    </Text>
+    <Text Include="InputDay9_2026.txt">
+      <Filter>Source Files\2026</Filter>
+    </Text>
   </ItemGroup>
 </Project>
